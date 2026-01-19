@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sejoli - Web 3a</title>
+    <link rel="stylesheet" href="assets/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <style>
+        body {
+            text-align: center;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background-color: #632020;
+            color: #fff;
+            font-size: 1 rem;
+            margin-top: auto;
+        }
+
+        .card:hover {
+            box-shadow: 0 8px 24px rgba(242, 249, 52, 0.5);
+            transform: translateY(-5px);
+        }
+
+        .card {
+            background-color: #632020;
+            padding: 2rem;
+            text-align: center;
+            font-size: 1.2rem;
+            font-weight: 800;
+            color: rgba(168, 15, 15, 0.534);
+        }
+    </style>
+</head>
+
+<body>
+
+    <thead>
+        <nav class=" navbar sticky-top navbar-expand-lg" style="background-color: #632020; color:#aad7e9;"
+            data-bs-theme="dark">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">
+                    <img src="image/knight.jpg" alt="logo" width="40" height="34" class="d-inline-block align-text-top">
+                    Lovers Kingdom
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#pro">Project</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#ATC">Option</a>
+                        </li>
+                        <li class="nav-item">
+                            <div class="col-md-4">
+
+                                <div class="p-1 mb-1  text-danger-emphasis">
+                                    <select id="inputState" class="form-select">
+                                        <option>Profil</option>
+                                        <option>About</option>
+                                        <option>Contact</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </thead>
+
+    <tbody>
+        <section class="container">
+            <div id="carouselExampleIndicators" class="carousel slide">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
+                        class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                        aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                        aria-label="Slide 3"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="https://i.pinimg.com/1200x/55/ad/61/55ad619b091f8ef1522ba6b3196a9e92.jpg"
+                            class="d-block w-100" alt="Slide-1">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://i.pinimg.com/736x/3a/22/da/3a22da8cbb0ec11e5a33ab7a4491462f.jpg"
+                            class="d-block w-100" alt="Slide-2">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://i.pinimg.com/1200x/8c/db/86/8cdb86b460aae79249efa78289147e2e.jpg"
+                            class="d-block w-100" alt="Slide-3">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="container-fluid">
+
+            <div class="row alert alert-warning" id="lovers">
+                <div class="col-md-9">
+                    <h1 class="display-3" style="color: #632020;" id="lovers">La la Lovers Word</h1>
+                    <p style="font-size: 1.5rem;font-weight: 400;">Lorem ipsum, dolor sit amet consectetur adipisicing
+                        elit. Laudantium,
+                        id debitis
+                        exercitationem iusto
+                        quis eum earum inventore consectetur voluptas excepturi sed nemo tempore. Tempore mollitia
+                        rem ipsa,
+                        ipsam est laboriosam.</p>
+                    <button type="button" class="btn btn-outline-succes">Get Started!</button>
+                </div>
+                <div class="col-md-3">
+                    <img src="https://i.pinimg.com/1200x/be/06/a5/be06a57cb7153567394005e0130dfd48.jpg" alt="logo"
+                        class="img-fluid rounded-circle w-28">
+                </div>
+                <hr>
+            </div>
+        </section>
+
+        <section class="container-fluid row p-1 justify-content-center" style="gap: 35px;">
+            <div class="card p-3" style="width: 18rem;">
+                <img src="image/prince.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the
+                        card’s content.</p>
+                </div>
+            </div>
+            <div class="card p-3" style="width: 18rem;">
+                <img src="image/princess.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                </div>
+            </div>
+            <div class="card p-3" style="width: 18rem;">
+                <img src="image/knight.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the
+                        card’s content.</p>
+                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the
+                        card’s content.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="container-fluid">
+
+            <div class="row alert alert-warning">
+                <div class="col-md-12">
+                    <h1 class="display-4" style="color: #632020; text-align: center;">Attack Lovers</h1>
+                    <p style="font-size: 1.5rem; font-weight: 400; text-align: center;">Lorem ipsum, dolor sit amet
+                        consectetur adipisicing
+                        elit. Laudantium,
+                        id debitis
+                        exercitationem iusto
+                        quis eum earum inventore consectetur voluptas excepturi sed nemo tempore. Tempore mollitia
+                        rem ipsa,
+                        ipsam est laboriosam.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="grid-gallery">
+
+            <div class="row p-4" style="border: 1px solid #632020; ">
+                <div class="row p-4">
+                    <h1 class="display-3" style="color: #632020;" id="pro">Action</h1>
+                    <div class="col-md-6">
+                        <p>to-u</p>
+                        <img src=" image/s2.jpg" alt="" style="width: 550px; height: 100px;">
+                    </div>
+                    <div class="col-md-6">
+                        <p>Fight-u</p>
+                        <img src=" image/s3.jpg" alt="" style="width: 550px; height: 100px;">
+                    </div>
+                </div>
+
+                <div class="row p-4 ">
+                    <div class="col-md-6">
+                        <p>die-u</p>
+                        <img src=" image/s1.jpg" alt="" style="width: 550px; height: 100px;">
+                    </div>
+                    <div class="col-md-6">
+                        <p>Find-u</p>
+                        <img src=" image/hop.jpg" alt="" style="width: 550px; height: 100px;">
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="container-fluid">
+
+            <div id="liveAlertPlaceholder">
+                <div class="row" id="ATC">
+                    <div class="md-12 m-1">
+                        <h6 style=" color: #632020; text-align: center;">Attack Lovers</h6>
+                        <img src="image/fire.jpg" alt="" style="width: 100%; height: 150px;">
+                    </div>
+                </div>
+            </div>
+            <button type="button" class="btn btn-outline-danger">
+                <a href="#lovers">Fall The Lovers</a>
+            </button></button>
+        </section><br>
+
+        <section class="container-fluid">
+            <div class="col-md-12 alert alert-warning">
+                <div class="row">
+                    <div class="col-xl-12 col-md-6">
+                        <h1 class="display-3" style="color: #632020;" id="Contact">Contact Lovers</h1>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Corrupti similique tempore alias!
+                            Adipisci
+                            impedit corporis dolore omnis rerum excepturi, consectetur incidunt quos inventore,
+                            architecto atque
+                            aperiam minus, voluptatem nemo similique!</p>
+                    </div>
+                    <div class="col-xl-3 col-md-6">
+                        <img src="https://i.pinimg.com/736x/ea/39/c1/ea39c177fc3abdcd18c776bb2e21d85c.jpg" alt="logo"
+                            class="img-fluid rounded-circle w-26">
+                    </div>
+                    <div class="col-xl-3 col-md-6">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Corrupti similique tempore alias!
+                            Adipisci
+                            impedit corporis dolore omnis rerum excepturi, consectetur incidunt quos inventore,
+                            architecto atque
+                            aperiam minus, voluptatem nemo similique!</p>
+                    </div>
+                    <div class="col-xl-3 col-md-6">
+                        <img src="https://i.pinimg.com/736x/45/05/42/450542103217146e4b1947cf948e5d50.jpg" alt="logo"
+                            class="img-fluid rounded-circle w-26">
+                    </div>
+                    <div class="col-xl-3 col-md-6">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Corrupti similique tempore alias!
+                            Adipisci
+                            impedit corporis dolore omnis rerum excepturi, consectetur incidunt quos inventore,
+                            architecto atque
+                            aperiam minus, voluptatem nemo similique!</p>
+                    </div>
+                    <div class="col-xl-3 col-md-6">
+                        <img src="https://i.pinimg.com/736x/0e/44/f9/0e44f930fdd0db1b20206a0d8f9f211f.jpg" alt="logo"
+                            class="img-fluid rounded-circle w-26">
+                    </div>
+                    <div class="col-xl-3 col-md-6">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Corrupti similique tempore alias!
+                            Adipisci
+                            impedit corporis dolore omnis rerum excepturi, consectetur incidunt quos inventore,
+                            architecto atque
+                            aperiam minus, voluptatem nemo similique!</p>
+                    </div>
+                    <div class="col-xl-3 col-md-6">
+                        <img src="https://i.pinimg.com/1200x/6b/8a/73/6b8a730024cde48d7dc4fb475c92ef29.jpg" alt="logo"
+                            class="img-fluid rounded-circle w-26">
+                    </div>
+                    <div class="col-xl-3 col-md-6">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Corrupti similique tempore alias!
+                            Adipisci
+                            impedit corporis dolore omnis rerum excepturi, consectetur incidunt quos inventore,
+                            architecto atque
+                            aperiam minus, voluptatem nemo similique!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>Copyright &copy; Lovers Kingdom 3A | Made with ❤️ </p>
+        </footer>
+    </tbody>
+
+
+</body>
+<script src=" assets/bootstrap-5.3.8-dist/js/bootstrap.min.js">
+</script>
+
+</html>
